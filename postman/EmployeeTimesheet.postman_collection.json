@@ -1,0 +1,86 @@
+{
+  "info": {
+    "name": "EmployeeTimesheet",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Hours Report",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/employees/hours-report",
+          "host": [
+            "http://localhost:8080"
+          ],
+          "path": [
+            "api",
+            "employees",
+            "hours-report"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Project Workload",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/employees/project-workload?projectId=1&minHours=10",
+          "host": [
+            "http://localhost:8080"
+          ],
+          "path": [
+            "api",
+            "employees",
+            "project-workload"
+          ],
+          "query": [
+            {
+              "key": "projectId",
+              "value": "1"
+            },
+            {
+              "key": "minHours",
+              "value": "10"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Department Summary",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/departments/summary",
+          "host": [
+            "http://localhost:8080"
+          ],
+          "path": [
+            "api",
+            "departments",
+            "summary"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Active Projects",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/projects/active",
+          "host": [
+            "http://localhost:8080"
+          ],
+          "path": [
+            "api",
+            "projects",
+            "active"
+          ]
+        }
+      }
+    }
+  ]
+}
